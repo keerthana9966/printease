@@ -4,14 +4,19 @@ const jwt = require('jsonwebtoken');
 const User = require('../models/User');
 const { authenticate } = require('../middleware/auth');
 
-const JWT_SECRET = process.env.JWT_SECRET || 'mysecret123';
-const VENDOR_INVITE_CODE = process.env.VENDOR_INVITE_CODE || 'VENDOR2024';
+function getJwtSecret() {
+  const secret = process.env.JWT_SECRET;
+  if (!secret) {
+    throw new Error('JWT_SECRET environment variable is required.');
+  }
+  return secret;
+}
 
 /**
  * Helper: sign a JWT token
  */
 function signToken(userId) {
-  return jwt.sign({ id: userId }, JWT_SECRET, { expiresIn: '7d' });
+  return jwt.sign({ id: userId }, getJwtSecret(), { expiresIn: '7d' });
 }
 
 // ─────────────────────────────────────────────────────────
@@ -79,7 +84,8 @@ router.post('/register/vendor', async (req, res) => {
     }
 
     // Validate vendor invite code
-    if (inviteCode !== VENDOR_INVITE_CODE) {
+    const expectedInvite = process.env.VENDOR_INVITE_CODE;
+    if (!expectedInvite || inviteCode !== expectedInvite) {
       return res.status(403).json({
         success: false,
         message: 'Invalid vendor invite code. Contact the administrator.'

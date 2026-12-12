@@ -5,10 +5,6 @@
 <br/>
 
 <p>
-  <a href="https://printease-smoky.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🚀%20Live%20Demo-printease--smoky.vercel.app-1534a0?style=for-the-badge&logoColor=white" alt="Live Demo"/>
-  </a>
-  &nbsp;
   <img src="https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
   &nbsp;
   <img src="https://img.shields.io/badge/MongoDB-Mongoose-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
@@ -52,18 +48,12 @@
 
 ---
 
-## 🌐 Live Demo
+## 👥 Demo Roles
 
-<div align="center">
-
-### 👉 [https://printease-smoky.vercel.app/](https://printease-smoky.vercel.app/)
-
-| Role | Login Type | Test Credentials |
+| Role | Login Type | Setup Notes |
 |---|---|---|
 | 🎓 Student | Customer Login | Register with any email |
-| 🏪 Vendor/Staff | Vendor Login | Register with invite code `VENDOR2024` |
-
-</div>
+| 🏪 Vendor/Staff | Vendor Login | Register with your configured `VENDOR_INVITE_CODE` |
 
 ---
 
@@ -288,14 +278,6 @@ printease/
 └── 📁 config/
     └── cloudinary.js         Cloudinary SDK setup
 ```
-
----
-
-## 📸 Screenshots
-
-| Home Page | Order Page | Vendor Dashboard |
-|---|---|---|
-| Hero with stats, steps, CTA | File upload + cost calculator | Live queue + metrics |
 
 ---
 
