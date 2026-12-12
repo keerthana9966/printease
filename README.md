@@ -281,6 +281,14 @@ printease/
 
 ---
 
+## 📸 Screenshots
+
+| Home | New Print Order | Vendor Dashboard |
+| :---: | :---: | :---: |
+| ![PrintEase Home](docs/screenshots/home.png) | ![New Print Order](docs/screenshots/order.png) | ![Vendor Dashboard](docs/screenshots/vendor-dashboard.png) |
+
+---
+
 ## 🛠️ What I Learned Building This
 
 - Designing **role-based access control** from scratch with JWT middleware
